@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href="paper.css">
+  <script src = "sissor.js"></script>
+</head>
+<body>
+  <p>Rock Paper Sissor</p>
+  <div>
+    <button class="button" onclick="game('rock');">
+      <h1 class="move">&#9994;</h1>
+    </button>
+    <button class="button" onclick="game('paper');">
+      <h1 class="move">&#128400;</h1>
+    </button>
+    <button class="button" onclick="game('sissor');">
+      <h1 class="move">&#9996;</h1>
+    </button>
+    <p id="g"></p>
+  </div>
+  <div class="score">
+    <div>
+    <div>Wins</div>
+    <div id="wins">0</div>
+    </div>
+  <div>
+    <div>Losses</div>
+    <div id="losses">0</div>
+  </div>
+  <div>
+    <div>Ties</div>
+    <div id="ties">0</div>
+  </div>
+  </div>
+  <div class="reset">
+    <button class="resetbutton" onclick="reset();">reset</button>
+  </div>
+</body>
+</html>

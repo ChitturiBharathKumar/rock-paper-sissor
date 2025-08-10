@@ -1,0 +1,39 @@
+p, .score div{ 
+  color: red;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700
+}
+.button{
+  height: 100px;
+  width: 100px;
+  margin-left: 20px;
+  background-color: gray;
+  border-radius: 50px;
+  border: solid white 2px;
+}
+body{
+  background-color: black;
+}
+div{
+  margin-top: 50px;
+}
+.score{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-gap: 10px;
+  justify-items: center;
+}
+.reset{
+  display: grid;
+  justify-items: center;
+  margin-top: 25px;
+}
+.resetbutton{
+  border: solid white 2px;
+  background-color: yellow;
+  color: red;
+  font-size: 25px;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
